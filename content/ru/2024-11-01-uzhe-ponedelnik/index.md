@@ -13,6 +13,6 @@ featuredImagePreview: "featured.jpg"
 
 А что, уже понедельник?..  
 
-![Кот и Понедельник](https://yxab.ru/ru/2024/11/uzhe-ponedelnik/featured.jpg)
+![Кот и Понедельник](https://dvesti.github.io/yx/ru/2024/11/uzhe-ponedelnik/featured.jpg)
 
 
