@@ -112,14 +112,14 @@ params:
   logo:
     ru:
       alt: YXAB
-      img: "/images/logo.jpg"
+      img: "https://dvesti.github.io/yx/images/logo.jpg"
       url: "https://dvesti.github.io/yx" #"/"
     en:
       alt: YXAB
-      img: "/images/logo.jpg"
+      img: "https://dvesti.github.io/yx/images/logo.jpg"
       url: "https://dvesti.github.io/yx" #"/"
   githubContentURL: "https://github.com/dvesti/yx/tree/master/content/"
-  twitterImage: "/images/logo.jpg"
+  twitterImage: "https://dvesti.github.io/yx/images/logo.jpg"
 
 #  logo:
 #    en:
